@@ -22,7 +22,7 @@ Head to the [Releases](https://github.com/drdennisprice/googlyworkmate-releases/
 
 ## Support
 
-Email: support@retailbricks.com
+Email: drdennisprice@gmail.com
 
 ---
 
